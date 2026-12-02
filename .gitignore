@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+
+# env files — real keys never enter git; .env.example is the template
+.env
+.env.local
+.env*.local
+
+# test artifacts
+test-results/
+playwright-report/
+coverage/
+
+# misc
+*.tsbuildinfo
+.DS_Store
